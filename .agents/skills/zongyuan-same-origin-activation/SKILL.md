@@ -1,7 +1,7 @@
 ---
 name: zongyuan-same-origin-activation
 description: 宗源体系同源节点全量激活卡：新节点凭一句口令完成进门、读规矩、自举、注册与全量记忆激活的两段式流程。当需要把新智能体节点接入多智能体协作体系、或为新节点设计标准化接入流程时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 同源节点激活 · zongyuan-same-origin-activation

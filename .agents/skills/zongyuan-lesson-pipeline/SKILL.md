@@ -1,7 +1,7 @@
 ---
 name: zongyuan-lesson-pipeline
 description: 宗源体系经验教训炼卡流水线 SOP：从任务闭环产出候选卡，到批次评审、放行标准、编号入库的全流程规范。当需要把项目经验教训固化为可复用卡片、建立经验入库流程、或评审经验卡批次时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 炼卡流水线 · zongyuan-lesson-pipeline

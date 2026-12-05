@@ -1,7 +1,7 @@
 ---
 name: zongyuan-root-skill-packs
 description: 技能包构建（zongyuan-root-skill-packs）道统算子，提供 `build`。当需要按清单校验并构建技能包时使用时使用。属宗源体系道统定名算子谱，支持 MCP stdio 与本地 Python 两种调用方式。
-license: MIT
+license: Apache-2.0
 ---
 
 # 技能包构建 · zongyuan-root-skill-packs

@@ -1,7 +1,7 @@
 ---
 name: zongyuan-archive-spec
 description: 宗源体系归档规范 v1.1：什么该归档、归档到哪、带什么凭证、如何校验。当需要建立项目归档制度、执行三道闸归档、或设计可追溯的档案体系时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 归档规范 · zongyuan-archive-spec

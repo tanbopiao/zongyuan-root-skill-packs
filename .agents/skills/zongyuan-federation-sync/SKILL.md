@@ -1,7 +1,7 @@
 ---
 name: zongyuan-federation-sync
 description: 宗源体系联邦差异同步 SOP：节点本地记忆到中枢再到全网的三段闭环，含差异包格式、冲突消解、合并节奏与安全约束。当需要设计多节点记忆同步、经验回灌、或分布式知识库一致性方案时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 联邦差异同步 · zongyuan-federation-sync

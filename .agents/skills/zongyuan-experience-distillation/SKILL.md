@@ -1,7 +1,7 @@
 ---
 name: zongyuan-experience-distillation
 description: 宗源体系经验提炼规范：定调可复用价值、提炼三时机、卡片四字段、编号规则、质量门与归档路径。当需要从工作过程提炼可复用经验、编写经验卡、或规范团队知识沉淀格式时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 经验提炼规范 · zongyuan-experience-distillation

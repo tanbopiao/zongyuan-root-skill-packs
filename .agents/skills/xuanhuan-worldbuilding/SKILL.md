@@ -1,7 +1,7 @@
 ---
 name: xuanhuan-worldbuilding
 description: 玄寰界玄幻世界观创作辅助：宇宙架构与天道规则、境界体系谱系、势力版图、纪元历史、人物小传、生命体系与剧情冲突图谱。当需要玄幻题材的世界观设定、剧情冲突设计、角色创作、或保持长篇设定一致性时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 玄寰界世界观创作 · xuanhuan-worldbuilding

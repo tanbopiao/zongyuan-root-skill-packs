@@ -31,7 +31,7 @@ python3 mcp_server.py（stdio）
 
 **English**: 技能包 (zongyuan-root-skill-packs) — part of the ZONGYUAN Daotong operator suite. 技能包构建体：能力按包组织，每包带清单；清单不齐不出包。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- **License / 许可证**: Apache-2.0
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `skillpack.build.v1`
 - **MCP 工具 / Tools**: `build`

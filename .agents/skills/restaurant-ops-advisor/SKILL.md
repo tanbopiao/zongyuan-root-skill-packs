@@ -1,7 +1,7 @@
 ---
 name: restaurant-ops-advisor
 description: 餐饮经营参谋系统方法论：以「治理闭环 + 经营真值」为差异化定位的门店经营决策辅助框架，含四条有用性判据、经营链路与模块映射、冷启动路径。当需要为餐饮门店设计经营分析系统、评估经营建议质量、或搭建低成本门店数据闭环时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 餐饮经营参谋 · restaurant-ops-advisor

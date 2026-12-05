@@ -1,7 +1,7 @@
 ---
 name: zongyuan-operator-receipt
 description: 宗源体系算子回执协议规范：机器可解析场景的结构化输出契约，统一任务回执、资产锁档、巡检告警等场景的状态与下一步动作格式，含安全边界与排除清单。当需要为自动化流水线定义结构化输出格式、或让调度器可靠解析智能体产出时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 算子回执协议 · zongyuan-operator-receipt

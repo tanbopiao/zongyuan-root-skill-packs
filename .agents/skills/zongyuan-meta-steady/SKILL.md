@@ -1,7 +1,7 @@
 ---
 name: zongyuan-meta-steady
 description: 宗源体系四条稳态元法则：多节点多 worker 多生态兼容、到位执行零返工、实例联通最优稳态、临时实例执行策略。当需要为多智能体系统建立执行纪律、消除返工、或判定系统稳态时使用。源自真实教训固化，非假设。
-license: MIT
+license: Apache-2.0
 ---
 
 # 稳态元法则 · zongyuan-meta-steady

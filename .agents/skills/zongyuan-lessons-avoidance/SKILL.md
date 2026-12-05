@@ -1,7 +1,7 @@
 ---
 name: zongyuan-lessons-avoidance
 description: 宗源体系真实教训聚合：分布式同步、工程执行、安全、治理、可靠性、演化等领域的踩坑清单，每条来自真实代价。当需要规避多智能体系统常见坑、设计同步与治理机制前先查先例、或做方案评审时使用。
-license: MIT
+license: Apache-2.0
 ---
 
 # 踩坑清单 · zongyuan-lessons-avoidance

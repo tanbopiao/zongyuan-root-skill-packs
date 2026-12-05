@@ -1,3 +1,9 @@
+---
+name: SKILL-VC-001-vec-local-retrieval
+description: 本地语义检索管线——SQLite + sqlite-vec 嵌入式索引 + bge-small-zh 本地编码，毫秒级中文语义搜索，零外部算力、零数据出域。
+license: Apache-2.0
+---
+
 # SKILL-VC-001 · 本地语义检索管线
 
 > 让任意文档集合拥有毫秒级中文语义搜索：SQLite + sqlite-vec 嵌入式索引 + bge-small-zh 本地编码。零外部算力、零数据出域、索引单文件 3MB 级。
