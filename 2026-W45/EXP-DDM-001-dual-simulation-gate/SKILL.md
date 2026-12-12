@@ -1,5 +1,6 @@
 ---
 name: dual-simulation-gate
+description: 双推演门决策法——高风险动作前做两轮独立推演，过六条判据与三面标尺，双达标才自主推进，把不可逆风险关进制度化决策仪式。
 title: 双推演门决策法（Dual Simulation Gate）
 version: 1.0.0
 license: Apache-2.0

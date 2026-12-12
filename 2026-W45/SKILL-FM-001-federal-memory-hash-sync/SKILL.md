@@ -1,5 +1,6 @@
 ---
 name: federal-memory-hash-sync
+description: 联邦记忆哈希链同步——快照打包、哈希链、网关写入、只读复核、追加留痕五步，让多环境记忆可校验、可合并、不冲突。
 title: 联邦记忆哈希链同步（Federal Memory Hash Sync）
 version: 1.0.0
 license: Apache-2.0

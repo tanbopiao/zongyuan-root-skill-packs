@@ -1,5 +1,6 @@
 ---
 name: seo-global-pusher
+description: SEO 全域推送器——sitemap 差分、IndexNow 全引擎推送、百度链接提交、指数退避重试、台账留痕，让搜索引擎分钟级收录新页面。
 title: SEO 全域推送器（Sitemap Diff → IndexNow/Baidu）
 version: 1.0.0
 license: Apache-2.0

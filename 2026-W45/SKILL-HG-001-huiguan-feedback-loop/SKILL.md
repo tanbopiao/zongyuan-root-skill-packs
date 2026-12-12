@@ -1,5 +1,6 @@
 ---
 name: huiguan-feedback-loop
+description: 规约回灌闭环——分层规约装配、逐字校验、逃逸负例回灌、重生成复判、正例回灌、指标留痕，一套可落地的质量自愈骨架。
 title: 规约回灌闭环（Regula Feedback Loop）
 version: 1.0.0
 license: Apache-2.0
